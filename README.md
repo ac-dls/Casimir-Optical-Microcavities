@@ -4,7 +4,6 @@ A first-principles simulation of a **self-assembled Casimir microcavity**: a gol
 
 The model system follows the experiments of Munkhbat et al., *Nature* 597, 214 (2021) and Hošková et al., *PNAS* 122, e2505144122 (2025). All code runs on a laptop CPU with free, open-source Python.
 
-![Summary figure](Casimir%20Images/16_summary_figure.png)
 
 ## Pipeline
 
